@@ -1,0 +1,8 @@
+{
+  "name": "Value Asset Korea - Integrated Real Estate & Smart FM",
+  "description": "Premium corporate website for Value Asset Korea - Comprehensive Real Estate Management, FM, PM, AM, and AI Smart Building Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #111111;
+    --brand-secondary: #2563EB;
+    --brand-accent: #000000;
+    --background: #FFFFFF;
+    --foreground: #111111;
+    --muted: #6B6B6B;
+    --muted-light: #F9F9F9;
+    --border: #E8E8E8;
+    --border-dark: #222222;
+  }
+
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard Variable", Pretendard, "Plus Jakarta Sans", "Inter", sans-serif;
+    scroll-behavior: smooth;
+    color: var(--foreground);
+    background-color: var(--background);
+    letter-spacing: -0.01em;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar - Minimal & Stark */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D1D1;
+  border-radius: 1px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #111111;
+}
+
+/* Monospace & Display classes */
+.font-display {
+  font-family: -apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", "Inter", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
